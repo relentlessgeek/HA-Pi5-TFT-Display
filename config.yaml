@@ -1,0 +1,13 @@
+name: "TFT Stats Display"
+description: "Displays system stats on the ST7789 240x240 TFT screen"
+version: "1.0.10"
+slug: "tft_display"
+init: false
+arch:
+  - aarch64
+devices:
+  - /dev/spidev0.0
+  - /dev/gpiochip0
+  - /dev/gpiomem0
+  - /dev/gpiomem4
+full_access: true
